@@ -1,0 +1,15 @@
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\bin\Debug\net10.0\Traffic Violation Reporting System.exe
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\bin\Debug\net10.0\Traffic Violation Reporting System.deps.json
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\bin\Debug\net10.0\Traffic Violation Reporting System.runtimeconfig.json
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\bin\Debug\net10.0\Traffic Violation Reporting System.dll
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\bin\Debug\net10.0\Traffic Violation Reporting System.pdb
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.AssemblyInfoInputs.cache
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.AssemblyInfo.cs
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.csproj.CoreCompileInputs.cache
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.dll
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\refint\Traffic Violation Reporting System.dll
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.pdb
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic Violation Reporting System.genruntimeconfig.cache
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\ref\Traffic Violation Reporting System.dll
+C:\Users\Jay Baclayon\source\repos\Traffic Violation Reporting System\Traffic Violation Reporting System\obj\Debug\net10.0\Traffic .05445A08.Up2Date

@@ -1,0 +1,22 @@
+1|4|Illegal parking|ABC 1234|Car|Lahug|Salinas Drive|2024-11-12 01:55|Parked on the sidewalk and blocked pedestrians.|Verified|Confirmed from the photo.|Juan Dela Cruz (CTO-001)
+2|1|Running a red light|ABC 1234|Car|Lahug|Gov. M. Cuenco Ave. intersection|2026-11-13 01:55|Crossed while the light was red.|Verified|Confirmed by CCTV.|Juan Dela Cruz (CTO-001)
+3|2|Illegal parking|ABC 1234|Car|Banilad|Banilad Town Centre entrance|2023-07-14 01:55|Double parked near the entrance.|Verified|Confirmed on site.|Juan Dela Cruz (CTO-001)
+4|3|No helmet|NBA 4521|Motorcycle|Guadalupe|V. Rama Avenue|2023-04-14 01:55|Rider and passenger had no helmets.|Verified|Confirmed.|Juan Dela Cruz (CTO-001)
+5|4|Reckless driving|KJL 3345|Van / SUV|Mabolo|Mabolo Church area|2024-03-15 01:55|Weaving between lanes at high speed.|Rejected|Not enough details to identify the vehicle.|Juan Dela Cruz (CTO-001)
+6|5|Illegal parking|XYZ 987|Truck|Labangon|Labangon Road|2025-10-16 01:55|Truck parked on a narrow road.|Submitted||
+7|6|Overloading|TBA 5566|Jeepney|Talamban|Talamban Road|2025-11-17 01:55|Passengers hanging on the back.|UnderReview||Juan Dela Cruz (CTO-001)
+8|7|Speeding|NBA 4521|Motorcycle|Basak San Nicolas|Natalio Bacalso Avenue|2026-11-18 01:55|Very fast through a busy market area.|Submitted||
+9|8|Speeding|GQE 6769|Motorcycle|Guadalupe|Tulip Street|2024-09-18 01:58|Over the speedlimit|Submitted||
+10|9|Beating the traffic light|QED 0097|Car|Cogon Ramos|V.Ranudo Street|2026-12-18 01:12|the red line was already displayed but the driver still sped up|Submitted||
+11|4|Illegal parking|CREF 5242|Car|Guadalupe|Salinas Drive|2024-01-12 01:55|Parked on the sidewalk and blocked pedestrians.|Verified|Confirmed from the photo.|Juan Dela Cruz (CTO-001)
+12|1|Running a red light|GEF 8234|Car|Banilad|Gov. M. Cuenco Ave. intersection|2025-02-13 01:55|Crossed while the light was red.|Verified|Confirmed by CCTV.|Juan Dela Cruz (CTO-001)
+13|2|Illegal parking|ABC 1234|Car|Bacayan|Banilad Town Centre entrance|2023-07-14 01:55|Double parked near the entrance.|Verified|Confirmed on site.|Juan Dela Cruz (CTO-001)
+14|3|No helmet|PBA 4521|Motorcycle|Guadalupe|V. Rama Avenue|2024-04-14 01:55|Rider and passenger had no helmets.|Verified|Confirmed.|Juan Dela Cruz (CTO-001)
+15|4|Reckless driving|OLP 3345|Van / SUV|Mabolo|Mabolo Church area|2023-03-15 01:55|Weaving between lanes at high speed.|Rejected|Not enough details to identify the vehicle.|Juan Dela Cruz (CTO-001)
+16|5|Illegal parking|ZZZ 987|Truck|Labangon|Labangon Road|2025-10-16 01:55|Truck parked on a narrow road.|Submitted||
+17|6|Overloading|DOM 5566|Jeepney|Pasil|Talamban Road|2024-11-17 01:55|Passengers hanging on the back.|UnderReview||Juan Dela Cruz (CTO-001)
+18|7|Speeding|BROM 4521|Motorcycle|Tagba-o|Natalio Bacalso Avenue|2024-11-18 01:55|Very fast through a busy market area.|Submitted||
+19|8|Speeding|GIF 6769|Motorcycle|Tinago|Tulip Street|2023-09-18 01:58|Over the speedlimit|Submitted||
+20|9|Beating the traffic light|GED 0097|Car|Tisa|V.Ranudo Street|2025-12-18 01:12|the red line was already displayed but the driver still sped up|Submitted||
+21|21|Reckless driving|GRE 9823|Car|Banilad|idk|2026-12-01 04:29|Violation traffic laws|Rejected|Confirmed by CCTV|Juan Two Three (CTO-002)
+22|21|Other|ABC 1234|Motorcycle|Guadalupe|I dont remember|2026-12-01 04:35|suspicious activity|Submitted||
